@@ -1,0 +1,11 @@
+name: ArmyBots
+version: 1.0.0
+main: dev.army.ArmyPlugin
+api-version: '26.3'
+commands:
+  army:
+    description: Army bot menu and orders
+    permission: armybots.use
+permissions:
+  armybots.use:
+    default: op
